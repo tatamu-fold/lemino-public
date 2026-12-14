@@ -1,8 +1,6 @@
 name: ft
 
 on:
-  schedule:
-    - cron: '4 */12 * * *'
   workflow_dispatch:
 
 jobs:
